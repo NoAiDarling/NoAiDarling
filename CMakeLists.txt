@@ -153,6 +153,7 @@ option(TARGET_i386 "Enable i386 slices" ON)
 option(TARGET_x86_64 "Enable x86_64 slices" ON)
 option(DEBIAN_PACKAGING "Packaging for Debian" OFF)
 option(ENABLE_TESTS "Install in-prefix unit tests" OFF)
+option(DARLING_BUILD_UIDEBUG "Build and install darling-uidebug, an inspector for AppKit applications" OFF)
 option(REGENERATE_SDK "Regenerate Header Files For Open Source SDK" OFF)
 
 if (DEBIAN_PACKAGING)
